@@ -1,5 +1,6 @@
 # Video and preset details
 There is a lot of different bits of information related to videos and presets.
+Tags like $(ep) and $(playlist) is used in presets. (they have their own wiki page)
 
 **Video Title**: The title
 
