@@ -1,0 +1,89 @@
+# The main window
+If you are running the program for the first time you should click on the settings
+button in the top left and go to the wiki page for the settings window.
+It is there you want to start.
+
+### Main UI Elements
+The following buttons and fields are always visible in this window
+
+**Pick files to upload**: Opens the choose files dialog there you select
+one or more video files to upload. All video files that was selected will
+then be added to the area to the left of the button, if non-video files was
+selected a alert dialog will show up stating that one or more of the selected files
+is not a video file and they will not be added. If the list to the left is not
+empty then new videos are added, the old will be replaced by the new.
+
+**Select a preset**: The select a preset drop down will contain a list of
+all your saved preset, select the one you want to apply for the selected videos
+or leave it blank. Presets can be added, edited and deleted in the settings window.
+
+**Automatic numbering**: If your preset uses the tag $(ep) in the title you
+can use the automatic numbering feature by entering the number to start on
+in the box. Then you later press apply preset "$(ep)" in the title will be
+replaced by a number. The first video in the list to the left will get the
+number in the automatic numbering field and all the following will be numbered one
+higher then the previous. If a preset is selected and it has the $(ep) tag,
+ and the automatic numbering field is empty the numbering will start at one (1).
+ If no preset is selected or the preset does not have the $(ep) tag then the
+ value in the automatic numbering field will be ignored
+
+ **Apply preset**: If no preset is selected then all selected videos will be moved
+ to the upload area with there filename as title and all other details will be unknown.
+ If a preset is selected then the title, description, tags and everything else from
+ the preset will be added to the selected videos. If the $(ep) tag is present it
+ will be replaced by the number in automatic numbering (more details in its section)
+  and if the $(playlist) tag is present in the preset description it will be replaced
+  by the URL to the playlist specified in the playlist. (If the preset does not
+  specify a playlist the tag will just be removed.)
+ The order of the added videos is the same as it was in the list to the left.
+
+ **Remove All Finished Uploads**: All videos in the list below that has finished uploading
+ will be removed from the list. Does not affect the other videos.
+
+ **Start All Ready Uploads**: Checks all videos listed below in order from
+  top to bottom and if they have the "Start Upload" button visible the action
+  linked to it will be executed.
+
+### Video buttons
+The following button affect a single video and between one and three of them
+is visible at a time for every video.
+
+ **Start Upload**: Queues the video for upload. Videos are
+ uploaded in the order they are started and only one will be uploaded at a time.
+ If you have not given the program permission to access your youtube channel you
+ will be asked to do so before the upload starts.
+
+ **Edit**: Makes title, description etc. editable. Videos scheduled
+ to be uploaded can not be edited unless they first are aborted.
+
+ **Delete**: Removes the video from the list without uploading it.
+ Will show a confirmation dialog before deleting allowing you to cancel if clicking by mistake.
+
+ **Cancel**: Discards all changes made to the video and revert
+ it to how it was before edit was clicked. Disables editing of the video.
+
+ **Save**: Saves the changes made to the video and disables
+ editing of the video.
+
+ **Abort**: Removes a video from the internal list of scheduled uploads.
+ If the video is currently being uploaded the upload will be stopped and the next
+ video in the queue will be started. An aborted video will remain in the list on
+ the screen and can be edited, deleted and started again later.
+
+ **Hide**: A video with this button visible has finished uploading
+ and by clicking this button it will be removed from the list on screen.
+
+### Close Window Dialog
+ If a upload is in progress then you click on the close button for the window
+ a dialog is shown containing the following buttons.
+
+ **Do not close**: Closes the dialog and the main window remains open as nothing
+ changed.
+
+ **Stop all uploads**: All started uploads will be aborted and the program closes.
+
+ **auto-restart started but unfinished uploads next time**: All uploads that
+ has been started is aborted and stored to your hard drive before closing
+ and the next time the program is launched they will be loaded back into the program.
+ They need to be started manually. Videos that was not scheduled to be uploaded
+ will be lost.
