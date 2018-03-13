@@ -44,6 +44,16 @@ higher then the previous. If a preset is selected and it has the $(ep) tag,
   top to bottom and if they have the "Start Upload" button visible the action
   linked to it will be executed.
 
+**Abort All Uploads**: Stops all started uploads, does exactly the same thing as
+manually clicking on abort for all uploads one at the time. Just less clicking for 
+the user. Before any uploads are stopped the user is showed a confirmation dialog 
+asking if they are sure they want to abort all uploads with a yes/no choice.
+
+**Abort All And Clear Uploads Area**: Shows a confirmation dialog asking if the user is 
+sure about aborting all uploads and clearing the upload area. If yes is selected, all 
+started uploads will be stopped followed by removing all videos from the list. useful if 
+the wrong preset accidentally was used.
+
 ### Video buttons
 The following button affect a single video and between one and three of them
 is visible at a time for every video.
