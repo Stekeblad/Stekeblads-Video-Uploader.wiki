@@ -1,0 +1,1 @@
+_Will be added in version 1.2, documentation will be added closer to release._
