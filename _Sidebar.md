@@ -1,0 +1,12 @@
+#### Windows
+- [Main Window](https://github.com/Stekeblad/Stekeblads-Video-Uploader/wiki/Main-Window)
+- [Preset Window](https://github.com/Stekeblad/Stekeblads-Video-Uploader/wiki/Preset-Window)
+  - [Localize Categories](https://github.com/Stekeblad/Stekeblads-Video-Uploader/wiki/Localize-Categories)
+  - [Manage Playlists](https://github.com/Stekeblad/Stekeblads-Video-Uploader/wiki/Manage-Playlists)
+- [Settings Window](https://github.com/Stekeblad/Stekeblads-Video-Uploader/wiki/Settings-Window)
+
+#### Other
+- [Wiki Home](https://github.com/Stekeblad/Stekeblads-Video-Uploader/wiki)
+- [$(ep) and $(playlist)](https://github.com/Stekeblad/Stekeblads-Video-Uploader/wiki/$(ep)-and-$(playlist))
+- [Revoking Youtube Permission](https://github.com/Stekeblad/Stekeblads-Video-Uploader/wiki/Revoking-Youtube-Permission)
+- [Video and Preset Details](https://github.com/Stekeblad/Stekeblads-Video-Uploader/wiki/Video-and-Preset-details)
