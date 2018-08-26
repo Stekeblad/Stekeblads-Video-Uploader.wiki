@@ -1,6 +1,7 @@
 # Video and preset details
 There is a lot of different bits of information related to videos and presets.
-Tags like $(ep) and $(playlist) is used in presets. (they have their own wiki page)
+[Tags like $(ep) and $(playlist)](https://github.com/Stekeblad/Stekeblads-Video-Uploader/wiki/%24(ep)-and-%24(playlist))
+ is used in presets.
 
 **Video Title**: The title
 
@@ -14,7 +15,9 @@ do not need to be here. Needs to be separated by a comma followed by a space. ("
 **Do (not) notify subscribers**: Notifies your subscribers that a new video is up.
 Not recommended then uploading a lot of videos. Suggesting to have it disabled in
 presets and enable it for only the first one in the uploads as no one loves being attacked
-by notifications.
+by notifications. Its up to Youtube if a notification is sent or not, there is probably a lot 
+of factors affecting this (for example the notification bell) and Stekeblads Video Uploader 
+can not promise that this option have any effect at all.
 
 **Playlist**: Select one of your playlists to add this video to
 
