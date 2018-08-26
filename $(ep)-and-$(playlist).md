@@ -4,7 +4,7 @@ Tags is used for automatic replacement of text and is used in preset titles and 
 ### $(ep)
 If $(ep) is used in a preset title, the videos using this preset can
 be automatially numbered using the automatic numbering feature. This replaces 
-$(ep) with the number.
+$(ep) with the number. More about automatic numbering in the main window wiki article
 
 ### $(playlist)
 If $(playlist) is used in a preset description and the preset has a 
