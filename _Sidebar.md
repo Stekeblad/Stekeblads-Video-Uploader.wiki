@@ -10,3 +10,4 @@
 - [$(ep) and $(playlist)](https://github.com/Stekeblad/Stekeblads-Video-Uploader/wiki/$(ep)-and-$(playlist))
 - [Revoking Youtube Permission](https://github.com/Stekeblad/Stekeblads-Video-Uploader/wiki/Revoking-Youtube-Permission)
 - [Video and Preset Details](https://github.com/Stekeblad/Stekeblads-Video-Uploader/wiki/Video-and-Preset-details)
+- [For developers](https://github.com/Stekeblad/Stekeblads-Video-Uploader/wiki/For-developers)
