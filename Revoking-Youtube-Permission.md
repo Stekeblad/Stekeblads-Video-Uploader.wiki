@@ -1,4 +1,4 @@
 # Revoking YouTube Permission
 
-If you on longer want to use Stekeblads Video Uploader you may want to revoke the permission to access your account.
-This can be done on the following Google page: [https://myaccount.google.com/permissions](https://myaccount.google.com/permissions)
+If you on longer want to use Stekeblads Video Uploader you may want to revoke the permission to access your account. Stekeblads Video Uploader will never access your YouTube account unless you perform an action in the program that requires it (for example refreshing playlists and uploading videos) but revoking permissions that is no longer needed is always good in a security point of view.
+You can manage all permissions you have granted to your Google-account on the following page: [https://myaccount.google.com/permissions](https://myaccount.google.com/permissions)
