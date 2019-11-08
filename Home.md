@@ -8,6 +8,12 @@ to help you find the page you are looking for, to quickly find what you
 are looking for you can also (starting in version 1.2) press F1 in the
 program to get to the wiki page for the current window.
 
+### Installation
+
+Stekeblads Video Uploader requires Java 8 and JavaFX to run. If you are using Windows you can
+[get Java from java.com](https://www.java.com/en/download/windows-64bit.jsp).
+If you are on Linux, Ubuntu etc. you need the packages "openjdk-8-jre" and "openjfx"
+
 ### To new users
 
 Sometimes it can be difficult to know where to start and this section
