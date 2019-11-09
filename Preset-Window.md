@@ -1,4 +1,3 @@
-# Preset Window
 In the settings window you configure presets, retrieves your playlists and
 retrieves the Youtube categories allowed to be used in your region. (More
 details on the categories in the localize categories wiki page).
