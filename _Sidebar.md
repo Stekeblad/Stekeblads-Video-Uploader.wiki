@@ -4,6 +4,7 @@
   - [Localize Categories](https://github.com/Stekeblad/Stekeblads-Video-Uploader/wiki/Localize-Categories)
   - [Manage Playlists](https://github.com/Stekeblad/Stekeblads-Video-Uploader/wiki/Manage-Playlists)
 - [Settings Window](https://github.com/Stekeblad/Stekeblads-Video-Uploader/wiki/Settings-Window)
+  - [Meta Data Tool Window](https://github.com/Stekeblad/Stekeblads-Video-Uploader/wiki/Meta-Data-Tool-Window)
 
 #### Other
 - [Wiki Home](https://github.com/Stekeblad/Stekeblads-Video-Uploader/wiki)
