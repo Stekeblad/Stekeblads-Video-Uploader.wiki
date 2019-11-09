@@ -1,5 +1,3 @@
-# Settings Window
-
 The settings window was added in version 1.2 but does not currently have
 many options. Here you can:
 
@@ -7,6 +5,8 @@ many options. Here you can:
 and English. Users can contribute with translations to other languages. Open
 an issue and tell what language you want to help adding for more information
 about how.
+
+- **Meta Data Tool** was added in version 1.3 together with the [$(metadata) tag](https://github.com/Stekeblad/Stekeblads-Video-Uploader/wiki/%24(ep)-and-%24(playlist)) that allows you to use metadata from video files in presets. This tool allows you to select a video file and get a list of all meta data found in it. Read more: [Meta Data Tool Window](https://github.com/Stekeblad/Stekeblads-Video-Uploader/wiki/Meta-Data-Tool-Window)
 
 - Find **links** to the wiki start page, the releases page and start page (all here on GitHub)
 
