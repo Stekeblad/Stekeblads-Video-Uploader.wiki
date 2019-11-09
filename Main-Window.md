@@ -1,9 +1,15 @@
-# The main window
-If you are running the program for the first time you should click on the settings
-button in the top left and go to the wiki page for the settings window.
-It is there you want to start.
+Its here you should be most of the time and where videos are uploaded from.
 
-### Main UI Elements
+## Top menu bar
+Located at the very top of the window you can find the following things:
+
+A button that opens **[the preset window](https://github.com/Stekeblad/Stekeblads-Video-Uploader/wiki/Preset-Window)**. Presets are a key feature of Stekeblads Video Uploader and allows you to quickly add video information to multiple videos and takes you from picking files to being ready to start the uploading of them in one click.
+
+A button to open the **[Settings window](https://github.com/Stekeblad/Stekeblads-Video-Uploader/wiki/Settings-Window)** that contains (more than settings) also some helpful links, for example to this wiki.
+
+Since version 1.3 it appears a **progress indicator** next to the settings button while presets is being applied to videos.
+
+## Main UI Elements
 The following buttons and fields are always visible in this window
 
 **Pick files to upload**: Opens the choose files dialog there you select
@@ -17,7 +23,7 @@ empty then new videos are added, the old will be replaced by the new.
 all your saved preset, select the one you want to apply for the selected videos
 or leave it blank. Presets can be added, edited and deleted in the settings window.
 
-**Automatic numbering**: If your preset uses the tag $(ep) in the title you
+**Automatic numbering**: If your preset uses the [$(ep)](https://github.com/Stekeblad/Stekeblads-Video-Uploader/wiki/%24%28ep%29-and-%24%28playlist%29) tag in the title you
 can use the automatic numbering feature by entering the number to start on
 in the box. Then you later press apply preset "$(ep)" in the title will be
 replaced by a number. The first video in the list to the left will get the
@@ -29,12 +35,9 @@ higher then the previous. If a preset is selected and it has the $(ep) tag,
 
  **Apply preset**: If no preset is selected then all selected videos will be moved
  to the upload area with there filename as title and all other details will be unknown.
- If a preset is selected then the title, description, tags and everything else from
- the preset will be added to the selected videos. If the $(ep) tag is present it
- will be replaced by the number in automatic numbering (more details in its section)
-  and if the $(playlist) tag is present in the preset description it will be replaced
-  by the URL to the playlist specified in the playlist. (If the preset does not
-  specify a playlist the tag will just be removed.)
+ If a preset is selected then the title, description, video tags and everything else from
+ the preset will be added to the selected videos. If the preset contains any [tags](https://github.com/Stekeblad/Stekeblads-Video-Uploader/wiki/%24%28ep%29-and-%24%28playlist%29) they
+ will be transformed.
  The order of the added videos is the same as it was in the list to the left.
 
  **Remove All Finished Uploads**: All videos in the list below that has finished uploading
@@ -54,7 +57,7 @@ sure about aborting all uploads and clearing the upload area. If yes is selected
 started uploads will be stopped followed by removing all videos from the list. useful if 
 the wrong preset accidentally was used.
 
-### Video buttons
+## Video buttons
 The following button affect a single video and between one and three of them
 is visible at a time for every video.
 
@@ -83,7 +86,7 @@ is visible at a time for every video.
  **Hide**: A video with this button visible has finished uploading
  and by clicking this button it will be removed from the list on screen.
 
-### Close Window Dialog
+## Close Window Dialog
  If a upload is in progress then you click on the close button for the window
  a dialog is shown containing the following buttons.
 
