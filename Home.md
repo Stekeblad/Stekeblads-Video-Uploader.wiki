@@ -14,16 +14,24 @@ Stekeblads Video Uploader requires Java 8 and JavaFX to run. If you are using Wi
 [get Java 8 from java.com](https://www.java.com/en/download/windows-64bit.jsp) and it have everything you need.
 
 If you are on Linux, Ubuntu etc. you need the packages "openjdk-8-jre" and "openjfx".
-openjdk-8-jre can be downloaded like nothing special like this
+First openjdk-8-jre:
 
 ```sudo apt install openjdk-8-jre```
 
-but installing openjfx the same way gives you a version for a higher version of java.
+If you get an error like "Unable to locate package" [you need to add the openjdk](https://unix.stackexchange.com/a/289171) repository like this:
+
+```
+sudo add-apt-repository ppa:openjdk-r/ppa
+sudo apt update
+```
+
+
+Installing openjfx without extra parameters gives you a version for a higher version of java.
 The code below is from [this stakcoverflow answer](https://stackoverflow.com/questions/56166267/how-do-i-get-java-fx-running-with-openjdk-8-on-ubuntu-18-04-2-lts). It forces a specific version of the openjfx packages that is for Java 8.
 
 ```
-apt install openjfx=8u161-b12-1ubuntu2 libopenjfx-jni=8u161-b12-1ubuntu2 libopenjfx-java=8u161-b12-1ubuntu2
-apt-mark hold openjfx libopenjfx-jni libopenjfx-java
+sudo apt install openjfx=8u161-b12-1ubuntu2 libopenjfx-jni=8u161-b12-1ubuntu2 libopenjfx-java=8u161-b12-1ubuntu2
+sudo apt-mark hold openjfx libopenjfx-jni libopenjfx-java
 ```
 
 
