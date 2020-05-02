@@ -5,8 +5,10 @@ explaining what is wrong and on which page.
 
 To the right (or at the bottom on mobile) there is a list of wiki pages
 to help you find the page you are looking for, to quickly find what you
-are looking for you can also (starting in version 1.2) press F1 in the
-program to get to the wiki page for the current window.
+are looking for you can also press F1 in the
+program to get to the wiki page for the current window. It is a known issue in 
+Java 8 that function keys do not work properly when the focus is on a text field
+or text area.
 
 ## Installation
 
@@ -27,7 +29,8 @@ sudo apt update
 
 
 Installing openjfx without extra parameters gives you a version for a higher version of java.
-The code below is from [this stakcoverflow answer](https://stackoverflow.com/questions/56166267/how-do-i-get-java-fx-running-with-openjdk-8-on-ubuntu-18-04-2-lts). It forces a specific version of the openjfx packages that is for Java 8.
+The code below is from [this stakcoverflow answer](https://stackoverflow.com/questions/56166267/how-do-i-get-java-fx-running-with-openjdk-8-on-ubuntu-18-04-2-lts).
+It forces a specific version of the openjfx packages that is for Java 8.
 
 ```
 sudo apt install openjfx=8u161-b12-1ubuntu2 libopenjfx-jni=8u161-b12-1ubuntu2 libopenjfx-java=8u161-b12-1ubuntu2
@@ -49,11 +52,10 @@ slightly outdated. Watching the videos you will notice for example that
 If you prefer reading, doing things in this order is a good idea. This
 assumes you already have downloaded the program and have Java installed:
 - [Check out the options](https://github.com/Stekeblad/Stekeblads-Video-Uploader/wiki/Settings-Window)
-in the Settings window (not so many options yet,
-you can select between showing the program in Swedish or English)
+in the Settings window
 - Go to the preset window and then
 [Localize Categories](https://github.com/Stekeblad/Stekeblads-Video-Uploader/wiki/Localize-Categories)
-- [And then Manage Playlists](https://github.com/Stekeblad/Stekeblads-Video-Uploader/wiki/Manage-Playlists)
+- Followed by [Manage Playlists](https://github.com/Stekeblad/Stekeblads-Video-Uploader/wiki/Manage-Playlists)
 - Read about
 [what details you can add to a video](https://github.com/Stekeblad/Stekeblads-Video-Uploader/wiki/Video-and-Preset-details)
  and more powerful preset automation by using

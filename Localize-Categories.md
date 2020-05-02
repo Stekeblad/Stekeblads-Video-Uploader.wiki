@@ -17,9 +17,9 @@ of countries and the codes for them.
 **Cancel**: Closes this window, nothing more.
 
 **Get categories**: checks the length of country and language code and if it
- is exactly two the details are sent to Youtube. If you have not given the
- program permission to access your Youtube channel you will be asked to do so
- before the request ot Youtube is sent. If everything is ok the window
- will close then the categories has been returned. If Youtube returns that the
- country or language code is invalid a dialog is displayed to tell this and
- you can double-check the codes and retry.
+is exactly two characters the details are sent to Youtube. If you have not given the
+program permission to access your Youtube channel you will be asked to do so
+before the request to Youtube is sent. If everything is ok the window
+will close then the categories has been returned. If Youtube returns that the
+country or language code is invalid a dialog is displayed to tell this and
+you can double-check the codes and retry.

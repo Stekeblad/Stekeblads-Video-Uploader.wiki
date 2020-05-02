@@ -4,7 +4,7 @@ Tags is used for automatic replacement of text and is used in preset titles, des
 ## $(ep)
 If $(ep) is used in a preset title, the videos using this preset can
 be automatically numbered using the automatic numbering feature. This replaces 
-$(ep) with the number. More about automatic numbering in the main window wiki article
+$(ep) with the number. More about automatic numbering in the [main window](https://github.com/Stekeblad/Stekeblads-Video-Uploader/wiki/Main-Window) wiki article
 
 ## $(playlist)
 If $(playlist) is used in a preset description and the preset has a 
@@ -13,8 +13,6 @@ if no playlist is selected for the preset then $(playlist) will be replaced with
 a empty string like it never existed in the description.
 
 ## $(rawname)
-Added in version 1.1.1
-
 If $(rawname) is used in a preset title, description or video tag, the videos using this preset will have it
 replaced by the name of the file. (Excluding the file extension.)
 

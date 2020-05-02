@@ -5,6 +5,7 @@
   - [Manage Playlists](https://github.com/Stekeblad/Stekeblads-Video-Uploader/wiki/Manage-Playlists)
 - [Settings Window](https://github.com/Stekeblad/Stekeblads-Video-Uploader/wiki/Settings-Window)
   - [Meta Data Tool Window](https://github.com/Stekeblad/Stekeblads-Video-Uploader/wiki/Meta-Data-Tool-Window)
+  - [Update Dialog](https://github.com/Stekeblad/Stekeblads-Video-Uploader/wiki/Update-dialog)
 
 #### Other
 - [Wiki Home](https://github.com/Stekeblad/Stekeblads-Video-Uploader/wiki)
