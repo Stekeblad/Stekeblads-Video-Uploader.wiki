@@ -12,6 +12,8 @@ or text area.
 
 ## Installation
 
+You will need your own API key for the YouTube Data API v3. Its free to set up and [this wiki page](https://github.com/Stekeblad/Stekeblads-Video-Uploader/wiki/Personal-API-key) can help you create an API key.
+
 Stekeblads Video Uploader requires Java 8 and JavaFX to run. If you are using Windows you can
 [get Java 8 from java.com](https://www.java.com/en/download/windows-64bit.jsp) and it have everything you need.
 
@@ -51,6 +53,7 @@ slightly outdated. Watching the videos you will notice for example that
 
 If you prefer reading, doing things in this order is a good idea. This
 assumes you already have downloaded the program and have Java installed:
+- [Create your YouTube API key](https://github.com/Stekeblad/Stekeblads-Video-Uploader/wiki/Personal-API-key)
 - [Check out the options](https://github.com/Stekeblad/Stekeblads-Video-Uploader/wiki/Settings-Window)
 in the Settings window
 - Go to the preset window and then
