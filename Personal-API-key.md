@@ -25,4 +25,4 @@ Now you have the API set up and you just need to add the credentials to Stekebla
 - Click Exit in the warning dialog
 - Open Stekeblads Video Uploader again and the warning is gone.
 
-If everything is correct you should now be able to use Stekeblads Video Uploader to make your uploading easier.
+If everything is correct you should now be able to use Stekeblads Video Uploader to make your uploading easier... if you are ok with all videos being locked to private. To be able to upload public and unlisted videos your API project must be reviewed and verified by YouTube, for this you need to fill out the [YouTube API Services - Audit and Quota Extension Form](https://support.google.com/youtube/contact/yt_api_form)
