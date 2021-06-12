@@ -12,8 +12,6 @@ or text area.
 
 ## Installation
 
-You will need your own API key for the YouTube Data API v3. Its free to set up and [this wiki page](https://github.com/Stekeblad/Stekeblads-Video-Uploader/wiki/Personal-API-key) can help you create an API key.
-
 Stekeblads Video Uploader requires Java 8 and JavaFX to run. If you are using Windows you can
 [get Java 8 from java.com](https://www.java.com/en/download/windows-64bit.jsp) and it have everything you need.
 
@@ -31,7 +29,7 @@ sudo apt update
 
 
 Installing openjfx without extra parameters gives you a version for a higher version of java.
-The code below is from [this stakcoverflow answer](https://stackoverflow.com/questions/56166267/how-do-i-get-java-fx-running-with-openjdk-8-on-ubuntu-18-04-2-lts).
+The code below is from [this stackoverflow answer](https://stackoverflow.com/questions/56166267/how-do-i-get-java-fx-running-with-openjdk-8-on-ubuntu-18-04-2-lts).
 It forces a specific version of the openjfx packages that is for Java 8.
 
 ```
@@ -53,7 +51,6 @@ slightly outdated. Watching the videos you will notice for example that
 
 If you prefer reading, doing things in this order is a good idea. This
 assumes you already have downloaded the program and have Java installed:
-- [Create your YouTube API key](https://github.com/Stekeblad/Stekeblads-Video-Uploader/wiki/Personal-API-key)
 - [Check out the options](https://github.com/Stekeblad/Stekeblads-Video-Uploader/wiki/Settings-Window)
 in the Settings window
 - Go to the preset window and then

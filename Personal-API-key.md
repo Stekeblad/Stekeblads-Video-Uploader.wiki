@@ -1,4 +1,15 @@
-Here is how you create your own API key for YouTube:
+Stekeblads Video Uploader allows you to use your own API key for accessing YouTube. This page describes how to add a key you already have and attempts to guide you if you need to create one.
+
+## If you have a working key already
+
+If you already have a verified API client then its very easy:
+- Close Stekeblads Video Uploader if its running.
+- Rename your secrets file to client_secrets.json
+- Copy or move it to the directory VideoUploader data/.auth
+(VideoUploader data is in the same folder as Stekeblads-Video-Uploader-<version number>.jar)
+- Open Stekeblads Video Uploader, your API secret file will now be used by Stekeblads Video Uploader when making requests to YouTube.
+
+## If you need help to create a new key
 
 Go to [Google Cloud/Developer Console](https://console.cloud.google.com/). Log in with your Google account and follow any steps to configure/update your accout if needed.
 
@@ -20,9 +31,8 @@ Go to APIs & Services --> Credentials and click create credentials, select OAuth
 - Click download json and save the file somewhere.
 - Rename the file to client_secrets.json
 
-Now you have the API set up and you just need to add the credentials to Stekeblads Video Uploader. Open Stekeblads Video Uploader and you should get a warning about a missing API key. Locate the folder mentioned in the warning (ends with VideoUploader data/.auth/client_secrets.json).
+Now you have the API set up and you just need to add the credentials to Stekeblads Video Uploader. Locate the folder VideoUploader data/.auth (VideoUploader data is in the same folder as Stekeblads-Video-Uploader-<version number>.jar)
 - Move the downloaded client_secrets.json file to the .auth folder
-- Click Exit in the warning dialog
-- Open Stekeblads Video Uploader again and the warning is gone.
+- Open Stekeblads Video Uploader, your API secret file will now be used by Stekeblads Video Uploader when making requests to YouTube.
 
 If everything is correct you should now be able to use Stekeblads Video Uploader to make your uploading easier... if you are ok with all videos being locked to private. To be able to upload public and unlisted videos your API project must be reviewed and verified by YouTube, for this you need to fill out the [YouTube API Services - Audit and Quota Extension Form](https://support.google.com/youtube/contact/yt_api_form)
